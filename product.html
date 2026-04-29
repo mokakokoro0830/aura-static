@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Light Serum 04 – AURA</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Inter:wght@300;400;500;600&family=Noto+Serif+JP:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="product.css">
+</head>
+<body>
+
+<div class="bar">
+  ¥10,000以上のご注文で送料無料 <span>·</span> 30日間返金保証
+</div>
+
+<header class="hd">
+  <div class="hd__inner">
+    <div class="hd__util" style="justify-content:flex-start"><a href="#">JP / EN</a></div>
+    <a href="index.html" class="hd__logo">AURA</a>
+    <div class="hd__util">
+      <a href="shop.html">SHOP</a>
+      <button>SEARCH</button>
+      <button class="hd__cart">CART <span class="hd__cart-count">2</span></button>
+    </div>
+  </div>
+</header>
+
+<!-- Product Detail -->
+<section class="pdp">
+  <div class="container">
+    <p class="bread">
+      <a href="index.html">Home</a><span>/</span>
+      <a href="shop.html">Shop</a><span>/</span>
+      <a href="shop.html#serum">Serum</a><span>/</span>
+      <span>Light Serum 04</span>
+    </p>
+
+    <div class="pdp__layout">
+
+      <!-- Gallery -->
+      <div class="pdp__gallery">
+        <div class="gal__main">
+          <img src="images/p3-serum.jpg" alt="Light Serum 04" id="gMain">
+        </div>
+        <div class="gal__thumbs">
+          <button class="thumb is-active" data-img="images/p3-serum.jpg"><img src="images/p3-serum.jpg" alt=""></button>
+          <button class="thumb" data-img="images/texture.jpg"><img src="images/texture.jpg" alt=""></button>
+          <button class="thumb" data-img="images/p2-toner.jpg"><img src="images/p2-toner.jpg" alt=""></button>
+          <button class="thumb" data-img="images/lifestyle.jpg"><img src="images/lifestyle.jpg" alt=""></button>
+        </div>
+      </div>
+
+      <!-- Info -->
+      <div class="pdp__info">
+        <p class="pdp__cat">Serum &nbsp;·&nbsp; 夜の集中ケア</p>
+        <h1 class="pdp__title">Light Serum 04</h1>
+        <p class="pdp__sub">— ナイアシンアミド5% × 米ぬか発酵エキス</p>
+
+        <div class="pdp__rating">
+          <span class="stars" aria-label="4.8 stars">★ ★ ★ ★ ★</span>
+          <span class="rating-num">4.8</span>
+          <a href="#reviews">128件のレビュー</a>
+        </div>
+
+        <p class="pdp__price">¥6,800 <small>（税込・30ml）</small></p>
+
+        <p class="pdp__lead">
+          肌の透明感とハリを同時にサポートする、夜の集中セラム。<br>
+          ナイアシンアミドが毛穴にアプローチし、米ぬか発酵エキスがやわらかく整える。<br>
+          軽やかなテクスチャーで、次に重ねるアイテムを邪魔しません。
+        </p>
+
+        <!-- Size selection -->
+        <div class="pdp__opts">
+          <p class="opt-label">サイズ</p>
+          <div class="opt-row">
+            <button class="opt is-active">30ml &nbsp;<small>¥6,800</small></button>
+            <button class="opt">15ml ミニ &nbsp;<small>¥3,800</small></button>
+          </div>
+        </div>
+
+        <!-- Quantity + Add to cart -->
+        <div class="pdp__qty-row">
+          <div class="qty">
+            <button aria-label="減らす">−</button>
+            <span>1</span>
+            <button aria-label="増やす">+</button>
+          </div>
+          <button class="btn btn--lg btn--full" onclick="alert('（デモ）カートに追加しました')">カートに追加 — ¥6,800</button>
+        </div>
+
+        <ul class="pdp__perks">
+          <li><span>✦</span> ¥10,000以上で送料無料</li>
+          <li><span>✦</span> 30日間返金保証</li>
+          <li><span>✦</span> パッケージは再生紙とリサイクルガラス</li>
+        </ul>
+
+        <!-- Tabs -->
+        <div class="pdp__tabs">
+          <div class="tab-heads">
+            <button class="th is-active" data-tab="t1">特徴</button>
+            <button class="th" data-tab="t2">使い方</button>
+            <button class="th" data-tab="t3">全成分</button>
+            <button class="th" data-tab="t4">配送・返品</button>
+          </div>
+
+          <div class="tab-panel is-active" id="t1">
+            <h3>機能</h3>
+            <ul class="dot-list">
+              <li>ナイアシンアミド 5% 配合 — 毛穴・キメ・ハリにアプローチ</li>
+              <li>米ぬか発酵エキス（新潟）— アミノ酸とビタミンEで角層を整える</li>
+              <li>無香料・無着色・パラベンフリー</li>
+              <li>1ml = 約20プッシュ。30ml で約2ヶ月分</li>
+            </ul>
+          </div>
+
+          <div class="tab-panel" id="t2">
+            <h3>使い方</h3>
+            <ol class="num-list">
+              <li><b>洗顔・トナー後の清潔な肌へ。</b>夜のお手入れに2-3滴。</li>
+              <li>手のひらで温め、顔全体になじませます。</li>
+              <li>気になる部分には重ね付けを。</li>
+              <li>その後、モイスチャライザーで蓋をします。</li>
+            </ol>
+            <p class="note">※ 最初の1週間は2日に1回からお試しください。</p>
+          </div>
+
+          <div class="tab-panel" id="t3">
+            <h3>全成分</h3>
+            <p class="ingredients">
+              水、グリセリン、ナイアシンアミド、コメヌカ発酵液、ヒアルロン酸Na、パンテノール、トコフェロール、グリチルリチン酸2K、フェノキシエタノール、エチルヘキシルグリセリン、クエン酸Na、クエン酸、キサンタンガム、PEG-60水添ヒマシ油
+            </p>
+            <p class="note">※ ナイアシンアミドは初回ご使用時に一時的な赤みが出る場合がございます。</p>
+          </div>
+
+          <div class="tab-panel" id="t4">
+            <h3>配送・返品について</h3>
+            <ul class="dot-list">
+              <li><b>配送:</b> 平日14時までのご注文で当日発送。¥10,000以上で送料無料。</li>
+              <li><b>到着目安:</b> 関東・中部圏 翌日 / その他 2-3日</li>
+              <li><b>返品:</b> 開封後30日以内であれば全額返金（合わなかった場合の保証）</li>
+              <li><b>定期便:</b> 60日ごとの自動配送で10%オフ</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Routine suggestion -->
+<section class="routine">
+  <div class="container">
+    <span class="kicker" style="text-align:center;display:block">— Recommended Routine</span>
+    <h2 class="h-section" style="text-align:center;margin-bottom:60px">Light Serum 04 と組み合わせる</h2>
+    <div class="routine__row">
+      <div class="step-card">
+        <span class="step-num">01</span>
+        <img src="images/p1-cleanser.jpg" alt="">
+        <p class="pcard__cat">Cleanser</p>
+        <h3 class="pcard__name">Quiet Cleanse</h3>
+        <p class="pcard__price">¥3,800</p>
+      </div>
+      <div class="arrow">→</div>
+      <div class="step-card">
+        <span class="step-num">02</span>
+        <img src="images/p2-toner.jpg" alt="">
+        <p class="pcard__cat">Toner</p>
+        <h3 class="pcard__name">Hinoki Mist</h3>
+        <p class="pcard__price">¥4,200</p>
+      </div>
+      <div class="arrow">→</div>
+      <div class="step-card is-current">
+        <span class="step-num">03</span>
+        <img src="images/p3-serum.jpg" alt="">
+        <p class="pcard__cat">Serum &nbsp;<i>(this)</i></p>
+        <h3 class="pcard__name">Light Serum 04</h3>
+        <p class="pcard__price">¥6,800</p>
+      </div>
+      <div class="arrow">→</div>
+      <div class="step-card">
+        <span class="step-num">04</span>
+        <img src="images/p4-moisturizer.jpg" alt="">
+        <p class="pcard__cat">Moisturizer</p>
+        <h3 class="pcard__name">Daily Veil</h3>
+        <p class="pcard__price">¥5,400</p>
+      </div>
+    </div>
+    <p class="routine__total">
+      4点まとめてセットで購入 → <b>¥18,000</b> <small>（通常 ¥20,200 / 11% オフ）</small>
+      <a href="#" class="lnk" style="margin-left:24px">セットで見る</a>
+    </p>
+  </div>
+</section>
+
+<!-- Reviews -->
+<section class="reviews container" id="reviews">
+  <div class="reviews__head">
+    <span class="kicker">— Customer Reviews</span>
+    <h2 class="h-section">128件のレビュー</h2>
+    <div class="reviews__rating">
+      <span class="rating-big">4.8</span>
+      <span class="stars stars--lg">★ ★ ★ ★ ★</span>
+      <span class="rating-meta">「ベタつかない」「香りが心地よい」と高評価</span>
+    </div>
+  </div>
+  <div class="reviews__list">
+    <article class="rv">
+      <div class="rv__head">
+        <span class="stars">★ ★ ★ ★ ★</span>
+        <span class="rv__date">2026.04.21</span>
+      </div>
+      <h4 class="rv__title">3週間で毛穴が引き締まった</h4>
+      <p class="rv__txt">他社のナイアシンアミド製品も試しましたが、AURAが一番肌に合いました。ベタつかず朝には肌がもっちりしています。香りもほのかで邪魔をしません。リピート確定。</p>
+      <p class="rv__by">Mさん（30代・乾燥肌）— 認証済み購入</p>
+    </article>
+    <article class="rv">
+      <div class="rv__head">
+        <span class="stars">★ ★ ★ ★ ☆</span>
+        <span class="rv__date">2026.04.18</span>
+      </div>
+      <h4 class="rv__title">パッケージが好き</h4>
+      <p class="rv__txt">中身も良いですが、まずパッケージのミニマルさに惹かれました。洗面台に置いたときの佇まいが整います。ガラス瓶でリサイクル可能な点も◎</p>
+      <p class="rv__by">Kさん（40代・混合肌）— 認証済み購入</p>
+    </article>
+    <article class="rv">
+      <div class="rv__head">
+        <span class="stars">★ ★ ★ ★ ★</span>
+        <span class="rv__date">2026.04.10</span>
+      </div>
+      <h4 class="rv__title">男性でも使いやすい</h4>
+      <p class="rv__txt">ジェンダーレスを謳っているだけあって、男性が洗面台に置いても違和感のないデザイン。テクスチャーも軽くて朝の髭剃り後にちょうど良いです。</p>
+      <p class="rv__by">Tさん（30代・脂性肌）— 認証済み購入</p>
+    </article>
+  </div>
+  <div style="text-align:center;margin-top:48px">
+    <a href="#" class="btn btn--outline">すべてのレビューを見る</a>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="ft">
+  <div class="ft__inner">
+    <div class="ft__top">
+      <div class="ft__brand">
+        <span class="logo">AURA</span>
+        <p>国産自然由来原料 × 透明な処方。<br>"光は、肌から。" を合言葉に、必要なものだけを残すスキンケアを作っています。</p>
+      </div>
+      <div class="ft__col">
+        <h4>Shop</h4>
+        <ul>
+          <li><a href="shop.html">All Products</a></li>
+          <li><a href="#">Cleansers</a></li>
+          <li><a href="#">Serums</a></li>
+          <li><a href="#">Moisturizers</a></li>
+          <li><a href="#">Body</a></li>
+        </ul>
+      </div>
+      <div class="ft__col">
+        <h4>About</h4>
+        <ul>
+          <li><a href="index.html#story">Brand Story</a></li>
+          <li><a href="#">Ingredients</a></li>
+          <li><a href="#">Sustainability</a></li>
+          <li><a href="#">Journal</a></li>
+        </ul>
+      </div>
+      <div class="ft__col">
+        <h4>Follow</h4>
+        <ul>
+          <li><a href="#">Instagram &nbsp;@aura.skin</a></li>
+          <li><a href="#">Twitter &nbsp;@aura_skin</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="ft__bottom">
+      <span>© 2026 AURA. All rights reserved.</span>
+      <div class="legal">
+        <a href="#">Terms</a><a href="#">Privacy</a><a href="#">特定商取引法</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script>
+// Tab switching
+document.querySelectorAll('.th').forEach(b => {
+  b.addEventListener('click', () => {
+    const id = b.dataset.tab;
+    document.querySelectorAll('.th').forEach(x => x.classList.remove('is-active'));
+    document.querySelectorAll('.tab-panel').forEach(x => x.classList.remove('is-active'));
+    b.classList.add('is-active');
+    document.getElementById(id).classList.add('is-active');
+  });
+});
+// Thumbnail switching
+document.querySelectorAll('.thumb').forEach(t => {
+  t.addEventListener('click', () => {
+    document.querySelectorAll('.thumb').forEach(x => x.classList.remove('is-active'));
+    t.classList.add('is-active');
+    document.getElementById('gMain').src = t.dataset.img;
+  });
+});
+// Quantity
+document.querySelectorAll('.qty button').forEach((b, i) => {
+  b.addEventListener('click', () => {
+    const span = b.parentElement.querySelector('span');
+    let n = parseInt(span.textContent);
+    n = i === 0 ? Math.max(1, n - 1) : n + 1;
+    span.textContent = n;
+  });
+});
+// Option selection
+document.querySelectorAll('.opt').forEach(o => {
+  o.addEventListener('click', () => {
+    o.parentElement.querySelectorAll('.opt').forEach(x => x.classList.remove('is-active'));
+    o.classList.add('is-active');
+  });
+});
+</script>
+
+</body>
+</html>
