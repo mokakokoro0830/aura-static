@@ -9,25 +9,35 @@
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Inter:wght@300;400;500;600&family=Noto+Serif+JP:wght@300;400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="styles.css">
 <link rel="stylesheet" href="shop.css">
+<link rel="stylesheet" href="product.css">
+<script src="i18n.js"></script>
 </head>
 <body>
 
-<!-- Announcement Bar -->
-<div class="bar">
-  ¥10,000以上のご注文で送料無料 <span>·</span> 30日間返金保証
+<!-- Portfolio Demo Banner -->
+<div class="demo-banner">
+  <span class="demo-banner__pill">PORTFOLIO DEMO</span>
+  <span class="demo-banner__text"
+    data-jp="これは架空ブランド「AURA」のポートフォリオサイトです。実際の購入・決済は発生しません。"
+    data-en="A portfolio piece — AURA is a fictional brand. No real purchases or payments occur."
+  >これは架空ブランド「AURA」のポートフォリオサイトです。実際の購入・決済は発生しません。</span>
 </div>
 
-<!-- Header -->
+<div class="bar"
+  data-jp-html="¥10,000以上のご注文で送料無料 <span>·</span> 30日間返金保証"
+  data-en-html="Free shipping on orders over ¥10,000 <span>·</span> 30-day money-back guarantee"
+>¥10,000以上のご注文で送料無料 <span>·</span> 30日間返金保証</div>
+
 <header class="hd">
   <div class="hd__inner">
     <div class="hd__util" style="justify-content:flex-start">
-      <a href="#">JP / EN</a>
+      <button class="lang-toggle" aria-label="Switch language"><b>JP</b> <span style="opacity:0.4">/ EN</span></button>
     </div>
     <a href="index.html" class="hd__logo">AURA</a>
     <div class="hd__util">
-      <a href="shop.html">SHOP</a>
-      <button>SEARCH</button>
-      <button class="hd__cart">CART <span class="hd__cart-count">2</span></button>
+      <a href="shop.html" data-jp="SHOP" data-en="SHOP">SHOP</a>
+      <button data-jp="検索" data-en="SEARCH">検索</button>
+      <button class="hd__cart"><span data-jp="カート" data-en="CART">カート</span> <span class="hd__cart-count">2</span></button>
     </div>
   </div>
   <nav class="hd__nav" style="border-top:1px solid var(--line);padding:14px 0">
@@ -41,21 +51,22 @@
   </nav>
 </header>
 
-<!-- Page Header -->
 <section class="shop-hero">
   <div class="container">
     <p class="bread">
-      <a href="index.html">Home</a>
+      <a href="index.html" data-jp="ホーム" data-en="Home">ホーム</a>
       <span>/</span>
       <span>Shop</span>
     </p>
     <span class="kicker">— All Products</span>
-    <h1 class="h-display">商品一覧</h1>
-    <p class="lead" style="margin-top:18px">12アイテム / 5カテゴリ。<br>全商品、国産自然由来原料で作られています。</p>
+    <h1 class="h-display" data-jp="商品一覧" data-en="All Products">商品一覧</h1>
+    <p class="lead" style="margin-top:18px"
+      data-jp-html="12アイテム / 5カテゴリ。<br>全商品、国産自然由来原料で作られています。"
+      data-en-html="12 items across 5 categories.<br>Every product is made from natural, Japan-sourced ingredients."
+    >12アイテム / 5カテゴリ。<br>全商品、国産自然由来原料で作られています。</p>
   </div>
 </section>
 
-<!-- Filter / Toolbar -->
 <section class="toolbar">
   <div class="container toolbar__inner">
     <div class="filter-pills">
@@ -67,154 +78,113 @@
       <button class="pill">Body <span>3</span></button>
     </div>
     <div class="sort">
-      <label for="sort">Sort by</label>
+      <label for="sort" data-jp="並び替え" data-en="Sort by">並び替え</label>
       <select id="sort">
-        <option>新着順</option>
-        <option>人気順</option>
-        <option>価格が安い順</option>
-        <option>価格が高い順</option>
+        <option data-jp="新着順" data-en="Newest">新着順</option>
+        <option data-jp="人気順" data-en="Popular">人気順</option>
+        <option data-jp="価格が安い順" data-en="Price: Low to High">価格が安い順</option>
+        <option data-jp="価格が高い順" data-en="Price: High to Low">価格が高い順</option>
       </select>
     </div>
   </div>
 </section>
 
-<!-- Product Grid -->
 <section class="shop-grid container">
   <div class="product-grid product-grid--shop">
 
     <a href="product.html" class="pcard">
-      <div class="pcard__img-wrap">
-        <span class="pcard__badge">BEST</span>
-        <img src="images/p1-cleanser.jpg" alt="">
-        <button class="pcard__add">+</button>
-      </div>
+      <div class="pcard__img-wrap"><span class="pcard__badge">BEST</span><img src="images/p1-cleanser.jpg" alt=""><button class="pcard__add">+</button></div>
       <p class="pcard__cat">Cleanser</p>
       <h3 class="pcard__name">Quiet Cleanse</h3>
-      <p class="pcard__desc">米ぬか由来のやさしい洗顔フォーム</p>
+      <p class="pcard__desc" data-jp="米ぬか由来のやさしい洗顔フォーム" data-en="Gentle rice-bran cleansing foam">米ぬか由来のやさしい洗顔フォーム</p>
       <p class="pcard__price">¥3,800 <small>/ 150g</small></p>
     </a>
 
     <a href="product.html" class="pcard">
-      <div class="pcard__img-wrap">
-        <img src="images/p2-toner.jpg" alt="">
-        <button class="pcard__add">+</button>
-      </div>
+      <div class="pcard__img-wrap"><img src="images/p2-toner.jpg" alt=""><button class="pcard__add">+</button></div>
       <p class="pcard__cat">Toner</p>
       <h3 class="pcard__name">Hinoki Mist</h3>
-      <p class="pcard__desc">青森ヒバの香るバランスミスト</p>
+      <p class="pcard__desc" data-jp="青森ヒバの香るバランスミスト" data-en="Balancing mist scented with Aomori hiba">青森ヒバの香るバランスミスト</p>
       <p class="pcard__price">¥4,200 <small>/ 120ml</small></p>
     </a>
 
     <a href="product.html" class="pcard">
-      <div class="pcard__img-wrap">
-        <span class="pcard__badge">NEW</span>
-        <img src="images/p3-serum.jpg" alt="">
-        <button class="pcard__add">+</button>
-      </div>
+      <div class="pcard__img-wrap"><span class="pcard__badge">NEW</span><img src="images/p3-serum.jpg" alt=""><button class="pcard__add">+</button></div>
       <p class="pcard__cat">Serum</p>
       <h3 class="pcard__name">Light Serum 04</h3>
-      <p class="pcard__desc">ナイアシンアミド5%・夜の集中ケア</p>
+      <p class="pcard__desc" data-jp="ナイアシンアミド5%・夜の集中ケア" data-en="5% Niacinamide · nighttime concentrate">ナイアシンアミド5%・夜の集中ケア</p>
       <p class="pcard__price">¥6,800 <small>/ 30ml</small></p>
     </a>
 
     <a href="product.html" class="pcard">
-      <div class="pcard__img-wrap">
-        <img src="images/p4-moisturizer.jpg" alt="">
-        <button class="pcard__add">+</button>
-      </div>
+      <div class="pcard__img-wrap"><img src="images/p4-moisturizer.jpg" alt=""><button class="pcard__add">+</button></div>
       <p class="pcard__cat">Moisturizer</p>
       <h3 class="pcard__name">Daily Veil</h3>
-      <p class="pcard__desc">朝のうるおいを閉じ込める乳液</p>
+      <p class="pcard__desc" data-jp="朝のうるおいを閉じ込める乳液" data-en="A morning emulsion that locks in moisture">朝のうるおいを閉じ込める乳液</p>
       <p class="pcard__price">¥5,400 <small>/ 50ml</small></p>
     </a>
 
     <a href="product.html" class="pcard">
-      <div class="pcard__img-wrap">
-        <img src="images/p5-body-oil.jpg" alt="">
-        <button class="pcard__add">+</button>
-      </div>
+      <div class="pcard__img-wrap"><img src="images/p5-body-oil.jpg" alt=""><button class="pcard__add">+</button></div>
       <p class="pcard__cat">Body</p>
       <h3 class="pcard__name">Camellia Body Oil</h3>
-      <p class="pcard__desc">屋久島サザンカ油100%のボディケア</p>
+      <p class="pcard__desc" data-jp="屋久島サザンカ油100%のボディケア" data-en="100% Yakushima sasanqua body oil">屋久島サザンカ油100%のボディケア</p>
       <p class="pcard__price">¥7,200 <small>/ 100ml</small></p>
     </a>
 
     <a href="product.html" class="pcard">
-      <div class="pcard__img-wrap">
-        <img src="images/p6.jpg" alt="">
-        <button class="pcard__add">+</button>
-      </div>
+      <div class="pcard__img-wrap"><img src="images/p6.jpg" alt=""><button class="pcard__add">+</button></div>
       <p class="pcard__cat">Serum</p>
       <h3 class="pcard__name">Glow Vitamin C</h3>
-      <p class="pcard__desc">ビタミンC誘導体・朝の透明感ケア</p>
+      <p class="pcard__desc" data-jp="ビタミンC誘導体・朝の透明感ケア" data-en="Vitamin C derivative · morning brightening">ビタミンC誘導体・朝の透明感ケア</p>
       <p class="pcard__price">¥6,400 <small>/ 30ml</small></p>
     </a>
 
     <a href="product.html" class="pcard">
-      <div class="pcard__img-wrap">
-        <span class="pcard__badge">LIMITED</span>
-        <img src="images/p7.jpg" alt="">
-        <button class="pcard__add">+</button>
-      </div>
+      <div class="pcard__img-wrap"><span class="pcard__badge">LIMITED</span><img src="images/p7.jpg" alt=""><button class="pcard__add">+</button></div>
       <p class="pcard__cat">Cleanser</p>
       <h3 class="pcard__name">Clay Reset</h3>
-      <p class="pcard__desc">和モンモリロナイト配合の週末マスク</p>
+      <p class="pcard__desc" data-jp="和モンモリロナイト配合の週末マスク" data-en="Weekend mask with Japanese montmorillonite">和モンモリロナイト配合の週末マスク</p>
       <p class="pcard__price">¥4,800 <small>/ 100g</small></p>
     </a>
 
     <a href="product.html" class="pcard">
-      <div class="pcard__img-wrap">
-        <img src="images/p8.jpg" alt="">
-        <button class="pcard__add">+</button>
-      </div>
+      <div class="pcard__img-wrap"><img src="images/p8.jpg" alt=""><button class="pcard__add">+</button></div>
       <p class="pcard__cat">Body</p>
       <h3 class="pcard__name">Hand Cream 02</h3>
-      <p class="pcard__desc">米ぬか × シアバターのリペアクリーム</p>
+      <p class="pcard__desc" data-jp="米ぬか × シアバターのリペアクリーム" data-en="Rice bran × shea butter repair cream">米ぬか × シアバターのリペアクリーム</p>
       <p class="pcard__price">¥2,800 <small>/ 50g</small></p>
     </a>
 
     <a href="product.html" class="pcard">
-      <div class="pcard__img-wrap">
-        <img src="images/ingredient-1.jpg" alt="">
-        <button class="pcard__add">+</button>
-      </div>
+      <div class="pcard__img-wrap"><img src="images/ingredient-1.jpg" alt=""><button class="pcard__add">+</button></div>
       <p class="pcard__cat">Toner</p>
       <h3 class="pcard__name">Rice Essence</h3>
-      <p class="pcard__desc">米ぬか発酵エキスの導入化粧水</p>
+      <p class="pcard__desc" data-jp="米ぬか発酵エキスの導入化粧水" data-en="Rice bran ferment essence-toner">米ぬか発酵エキスの導入化粧水</p>
       <p class="pcard__price">¥4,800 <small>/ 150ml</small></p>
     </a>
 
     <a href="product.html" class="pcard">
-      <div class="pcard__img-wrap">
-        <img src="images/ingredient-2.jpg" alt="">
-        <button class="pcard__add">+</button>
-      </div>
+      <div class="pcard__img-wrap"><img src="images/ingredient-2.jpg" alt=""><button class="pcard__add">+</button></div>
       <p class="pcard__cat">Body</p>
       <h3 class="pcard__name">Bath Salt 03</h3>
-      <p class="pcard__desc">伊豆大島の海塩 × ヒノキ精油</p>
+      <p class="pcard__desc" data-jp="伊豆大島の海塩 × ヒノキ精油" data-en="Izu-Oshima sea salt × hinoki essential oil">伊豆大島の海塩 × ヒノキ精油</p>
       <p class="pcard__price">¥3,600 <small>/ 300g</small></p>
     </a>
 
     <a href="product.html" class="pcard">
-      <div class="pcard__img-wrap">
-        <img src="images/texture.jpg" alt="">
-        <button class="pcard__add">+</button>
-      </div>
+      <div class="pcard__img-wrap"><img src="images/texture.jpg" alt=""><button class="pcard__add">+</button></div>
       <p class="pcard__cat">Moisturizer</p>
       <h3 class="pcard__name">Night Balm</h3>
-      <p class="pcard__desc">就寝前の濃密リペアバーム</p>
+      <p class="pcard__desc" data-jp="就寝前の濃密リペアバーム" data-en="A rich repair balm for bedtime">就寝前の濃密リペアバーム</p>
       <p class="pcard__price">¥7,800 <small>/ 50g</small></p>
     </a>
 
     <a href="product.html" class="pcard">
-      <div class="pcard__img-wrap">
-        <span class="pcard__badge">SET</span>
-        <img src="images/lifestyle.jpg" alt="">
-        <button class="pcard__add">+</button>
-      </div>
+      <div class="pcard__img-wrap"><span class="pcard__badge">SET</span><img src="images/lifestyle.jpg" alt=""><button class="pcard__add">+</button></div>
       <p class="pcard__cat">Gift Set</p>
       <h3 class="pcard__name">Starter Trio</h3>
-      <p class="pcard__desc">クレンザー・トナー・セラムの3点セット</p>
+      <p class="pcard__desc" data-jp="クレンザー・トナー・セラムの3点セット" data-en="Cleanser · Toner · Serum three-piece set">クレンザー・トナー・セラムの3点セット</p>
       <p class="pcard__price">¥12,800 <small>/ Save ¥2,000</small></p>
     </a>
 
@@ -227,26 +197,27 @@
   </div>
 </section>
 
-<!-- Newsletter -->
 <section class="news">
   <div class="news__inner">
     <span class="kicker">— Newsletter</span>
-    <h2 class="news__title">毎月一通だけの、ご挨拶。</h2>
-    <p class="news__lead">新作のお知らせ、原料の話、季節のスキンケア。</p>
-    <form class="news__form" onsubmit="event.preventDefault(); alert('（デモ）ご登録ありがとうございました。');">
+    <h2 class="news__title" data-jp="毎月一通だけの、ご挨拶。" data-en="One letter, once a month.">毎月一通だけの、ご挨拶。</h2>
+    <p class="news__lead" data-jp="新作のお知らせ、原料の話、季節のスキンケア。" data-en="New launches, ingredient stories, seasonal skincare.">新作のお知らせ、原料の話、季節のスキンケア。</p>
+    <form class="news__form" onsubmit="event.preventDefault(); alert((window.AURA_I18N&&AURA_I18N.current==='en')?'(Demo) Thank you for subscribing.':'（デモ）ご登録ありがとうございました。');">
       <input type="email" placeholder="your@email.com" required>
-      <button type="submit">登録 →</button>
+      <button type="submit" data-jp="登録 →" data-en="Subscribe →">登録 →</button>
     </form>
   </div>
 </section>
 
-<!-- FOOTER -->
 <footer class="ft">
   <div class="ft__inner">
     <div class="ft__top">
       <div class="ft__brand">
         <span class="logo">AURA</span>
-        <p>国産自然由来原料 × 透明な処方。<br>"光は、肌から。" を合言葉に、<br>必要なものだけを残すスキンケアを作っています。</p>
+        <p
+          data-jp-html="国産自然由来原料 × 透明な処方。<br>&quot;光は、肌から。&quot; を合言葉に、<br>必要なものだけを残すスキンケアを作っています。"
+          data-en-html="Natural Japanese ingredients × transparent formulation.<br>“Light comes from within.” —<br>Skincare distilled to only what your skin needs."
+        >国産自然由来原料 × 透明な処方。<br>"光は、肌から。" を合言葉に、<br>必要なものだけを残すスキンケアを作っています。</p>
       </div>
       <div class="ft__col">
         <h4>Shop</h4>
@@ -290,7 +261,7 @@
       <div class="legal">
         <a href="#">Terms</a>
         <a href="#">Privacy</a>
-        <a href="#">特定商取引法</a>
+        <a href="#" data-jp="特定商取引法" data-en="Commercial Transactions">特定商取引法</a>
       </div>
     </div>
   </div>

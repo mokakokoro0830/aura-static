@@ -1,3 +1,153 @@
+/* === Language Toggle Button === */
+.lang-toggle{
+  font-family:var(--sans);font-size:0.78rem;letter-spacing:0.15em;
+  background:transparent;border:1px solid var(--line);
+  padding:8px 14px;cursor:pointer;color:var(--ink);
+  transition:border-color .2s,background .2s;
+}
+.lang-toggle:hover{border-color:var(--ink);background:var(--bg-2)}
+.lang-toggle b{font-weight:600}
+
+/* === Portfolio Demo Banner (top of page) === */
+.demo-banner{
+  background:#1A1F36;color:#fff;
+  padding:10px 20px;text-align:center;
+  font-family:-apple-system,BlinkMacSystemFont,'Inter',sans-serif;
+  font-size:0.78rem;letter-spacing:0.02em;line-height:1.5;
+  display:flex;align-items:center;justify-content:center;gap:14px;flex-wrap:wrap;
+  border-bottom:1px solid #2D3548;
+  position:relative;
+}
+.demo-banner::before{
+  content:'';position:absolute;left:0;top:0;bottom:0;width:4px;
+  background:linear-gradient(180deg,#635BFF,#FF8B6B);
+}
+.demo-banner__pill{
+  background:#635BFF;color:#fff;
+  padding:4px 10px;border-radius:3px;
+  font-size:0.62rem;font-weight:700;letter-spacing:0.15em;
+  flex-shrink:0;
+}
+.demo-banner__text{font-weight:500}
+.demo-banner__text-en{
+  font-style:italic;opacity:0.6;font-size:0.72rem;
+  display:block;width:100%;margin-top:2px;
+}
+@media(max-width:720px){
+  .demo-banner{font-size:0.72rem;padding:8px 14px;gap:8px}
+  .demo-banner__text-en{display:none}
+}
+
+/* === Buy Button DEMO tag === */
+#buy-btn{position:relative}
+.buy-btn__demo-tag{
+  display:inline-block;
+  background:#635BFF;color:#fff;
+  font-size:0.6rem;font-weight:700;letter-spacing:0.15em;
+  padding:3px 8px;border-radius:3px;
+  margin-right:10px;vertical-align:middle;
+  font-family:-apple-system,BlinkMacSystemFont,'Inter',sans-serif;
+}
+
+/* === Stripe Demo Modal Demo Ribbon === */
+.stripe-demo__demo-ribbon{
+  position:absolute;top:0;left:0;right:0;
+  background:#FF8B6B;color:#fff;
+  text-align:center;padding:6px 14px;
+  font-size:0.66rem;font-weight:700;letter-spacing:0.12em;
+  z-index:3;
+}
+.stripe-demo .stripe-demo__header{padding-top:36px}
+
+/* === Stripe Test Notice === */
+.stripe-notice{
+  background:#FAF6EE;border-left:3px solid #635BFF;
+  padding:14px 18px;margin:16px 0 28px;
+  font-family:var(--sans);font-size:0.78rem;line-height:1.6;
+}
+.stripe-notice__title{font-weight:600;color:#1A1F36;margin-bottom:6px;font-size:0.82rem;letter-spacing:0.05em}
+.stripe-notice__body{color:#3C4257;line-height:1.7}
+.stripe-notice__body code{background:#fff;padding:2px 8px;border-radius:3px;font-family:'Menlo',monospace;font-size:0.78rem;color:#635BFF;border:1px solid #E3E8EE;display:inline-block;margin:2px 0}
+
+/* === Stripe Demo Modal (mimics real Stripe Checkout UI) === */
+.stripe-demo-overlay{
+  position:fixed;inset:0;z-index:9999;
+  background:rgba(15,23,42,0.6);backdrop-filter:blur(4px);
+  display:grid;place-items:center;
+  opacity:0;transition:opacity .3s ease;
+  font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;
+}
+.stripe-demo-overlay.is-shown{opacity:1}
+.stripe-demo{
+  background:#fff;border-radius:14px;width:min(440px,92vw);
+  box-shadow:0 30px 60px rgba(0,0,0,0.3);
+  transform:translateY(20px) scale(0.96);transition:transform .35s cubic-bezier(.2,.9,.3,1);
+  overflow:hidden;position:relative;
+}
+.stripe-demo-overlay.is-shown .stripe-demo{transform:translateY(0) scale(1)}
+.stripe-demo__close{
+  position:absolute;top:12px;right:12px;
+  width:32px;height:32px;border:none;background:rgba(255,255,255,0.25);
+  border-radius:50%;font-size:18px;line-height:1;cursor:pointer;
+  color:#fff;z-index:2;
+}
+.stripe-demo__close:hover{background:rgba(255,255,255,0.4)}
+.stripe-demo__header{
+  background:linear-gradient(135deg,#635BFF 0%,#7B73FF 100%);
+  color:#fff;padding:24px 28px 20px;
+  display:flex;align-items:center;gap:12px;position:relative;
+}
+.stripe-demo__brand{
+  font-family:'Sohne','Inter',-apple-system,sans-serif;
+  font-weight:700;font-size:1.4rem;letter-spacing:-0.02em;
+}
+.stripe-demo__test{
+  font-size:0.62rem;letter-spacing:0.15em;font-weight:600;
+  background:rgba(255,255,255,0.25);padding:4px 10px;border-radius:3px;
+  margin-left:auto;
+}
+.stripe-demo__body{padding:24px 28px 28px}
+.stripe-demo__merchant{
+  display:flex;flex-direction:column;gap:4px;
+  padding-bottom:18px;border-bottom:1px solid #E3E8EE;margin-bottom:18px;
+  font-family:inherit;
+}
+.stripe-demo__merchant strong{font-size:0.92rem;color:#1A1F36;font-weight:600}
+.stripe-demo__merchant span{font-size:0.82rem;color:#697386}
+.stripe-demo__total{
+  display:flex;justify-content:space-between;align-items:baseline;
+  padding:14px 16px;background:#F7FAFC;border-radius:8px;margin-bottom:22px;
+}
+.stripe-demo__total span{font-size:0.82rem;color:#697386}
+.stripe-demo__total b{font-size:1.4rem;color:#1A1F36;font-weight:600}
+.stripe-demo__field{margin-bottom:14px}
+.stripe-demo__field label{
+  display:block;font-size:0.72rem;font-weight:600;color:#1A1F36;
+  margin-bottom:6px;letter-spacing:0.02em;
+}
+.stripe-demo__field input{
+  width:100%;padding:12px 14px;font-size:0.92rem;
+  border:1px solid #E3E8EE;border-radius:6px;
+  font-family:inherit;color:#1A1F36;
+  transition:border-color .15s,box-shadow .15s;
+}
+.stripe-demo__field input:focus{
+  outline:none;border-color:#635BFF;
+  box-shadow:0 0 0 3px rgba(99,91,255,0.18);
+}
+.stripe-demo__row{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:8px}
+.stripe-demo__pay{
+  width:100%;padding:14px;margin-top:8px;
+  background:#635BFF;color:#fff;border:none;border-radius:6px;
+  font-size:0.95rem;font-weight:600;letter-spacing:0.02em;cursor:pointer;
+  transition:background .15s;font-family:inherit;
+}
+.stripe-demo__pay:hover{background:#5851DB}
+.stripe-demo__pay:disabled{background:#A5A0FF;cursor:wait}
+.stripe-demo__note{
+  font-size:0.7rem;color:#697386;text-align:center;margin-top:14px;line-height:1.5;
+}
+
 /* === Product Detail Page === */
 
 .pdp{padding:60px 0 120px;background:var(--bg)}

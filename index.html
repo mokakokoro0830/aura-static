@@ -9,25 +9,35 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Inter:wght@300;400;500;600&family=Noto+Serif+JP:wght@300;400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="product.css">
+<script src="i18n.js"></script>
 </head>
 <body>
 
-<!-- Announcement Bar -->
-<div class="bar">
-  ¥10,000以上のご注文で送料無料 <span>·</span> 30日間返金保証 <span>·</span> 全国配送
+<!-- Portfolio Demo Banner -->
+<div class="demo-banner">
+  <span class="demo-banner__pill">PORTFOLIO DEMO</span>
+  <span class="demo-banner__text"
+    data-jp="これは架空ブランド「AURA」のポートフォリオサイトです。実際の購入・決済は発生しません。"
+    data-en="A portfolio piece — AURA is a fictional brand. No real purchases or payments occur."
+  >これは架空ブランド「AURA」のポートフォリオサイトです。実際の購入・決済は発生しません。</span>
 </div>
 
-<!-- Header -->
+<div class="bar"
+  data-jp-html="¥10,000以上のご注文で送料無料 <span>·</span> 30日間返金保証 <span>·</span> 全国配送"
+  data-en-html="Free shipping over ¥10,000 <span>·</span> 30-day money-back guarantee <span>·</span> Nationwide delivery"
+>¥10,000以上のご注文で送料無料 <span>·</span> 30日間返金保証 <span>·</span> 全国配送</div>
+
 <header class="hd">
   <div class="hd__inner">
     <div class="hd__util" style="justify-content:flex-start">
-      <a href="#">JP / EN</a>
+      <button class="lang-toggle" aria-label="Switch language"><b>JP</b> <span style="opacity:0.4">/ EN</span></button>
     </div>
     <a href="index.html" class="hd__logo">AURA</a>
     <div class="hd__util">
-      <a href="shop.html">SHOP</a>
-      <button>SEARCH</button>
-      <button class="hd__cart">CART <span class="hd__cart-count">2</span></button>
+      <a href="shop.html" data-jp="SHOP" data-en="SHOP">SHOP</a>
+      <button data-jp="検索" data-en="SEARCH">検索</button>
+      <button class="hd__cart"><span data-jp="カート" data-en="CART">カート</span> <span class="hd__cart-count">2</span></button>
     </div>
   </div>
   <nav class="hd__nav" style="border-top:1px solid var(--line);padding:14px 0">
@@ -41,21 +51,20 @@
   </nav>
 </header>
 
-<!-- HERO -->
 <section class="hero">
   <div class="hero__txt">
     <p class="hero__no">No. 04</p>
     <h1 class="hero__title">
-      <span>光は、</span>
-      <span><em>肌から。</em></span>
+      <span data-jp="光は、" data-en="Light comes,">光は、</span>
+      <span><em data-jp="肌から。" data-en="from within.">肌から。</em></span>
     </h1>
-    <p class="hero__sub">
-      国産自然由来原料 × 透明な処方。<br>
-      毎日の手のひらに、自分への問いを。
-    </p>
+    <p class="hero__sub"
+      data-jp-html="国産自然由来原料 × 透明な処方。<br>毎日の手のひらに、自分への問いを。"
+      data-en-html="Natural Japanese ingredients × transparent formulation.<br>A small question in your palm, every day."
+    >国産自然由来原料 × 透明な処方。<br>毎日の手のひらに、自分への問いを。</p>
     <div class="hero__cta">
-      <a href="shop.html" class="btn btn--lg">商品を見る</a>
-      <a href="#story" class="lnk">ブランドの哲学</a>
+      <a href="shop.html" class="btn btn--lg" data-jp="商品を見る" data-en="Shop the Range">商品を見る</a>
+      <a href="#story" class="lnk" data-jp="ブランドの哲学" data-en="Our Philosophy">ブランドの哲学</a>
     </div>
     <div class="hero__meta">
       <span>EST. 2024 / TOKYO</span>
@@ -73,177 +82,204 @@
   </div>
 </section>
 
-<!-- FEATURED PRODUCTS -->
 <section class="featured container">
   <div class="featured__head">
     <div class="featured__title">
       <span class="kicker">— Best Sellers</span>
-      <h2 class="h-section">毎日に、寄り添う5つ。</h2>
+      <h2 class="h-section" data-jp="毎日に、寄り添う5つ。" data-en="Five daily essentials.">毎日に、寄り添う5つ。</h2>
     </div>
-    <a href="shop.html" class="lnk">すべての商品を見る</a>
+    <a href="shop.html" class="lnk" data-jp="すべての商品を見る" data-en="View all products">すべての商品を見る</a>
   </div>
 
   <div class="product-grid">
     <article class="pcard">
-      <div class="pcard__img-wrap">
-        <span class="pcard__badge">BEST</span>
-        <img src="images/p1-cleanser.jpg" alt="">
-        <button class="pcard__add" aria-label="カートに追加">+</button>
-      </div>
+      <div class="pcard__img-wrap"><span class="pcard__badge">BEST</span><img src="images/p1-cleanser.jpg" alt=""><button class="pcard__add" aria-label="Add">+</button></div>
       <p class="pcard__cat">Cleanser</p>
       <h3 class="pcard__name">Quiet Cleanse</h3>
-      <p class="pcard__desc">米ぬか由来のやさしい洗顔フォーム</p>
+      <p class="pcard__desc" data-jp="米ぬか由来のやさしい洗顔フォーム" data-en="Gentle rice-bran cleansing foam">米ぬか由来のやさしい洗顔フォーム</p>
       <p class="pcard__price">¥3,800 <small>/ 150g</small></p>
     </article>
 
     <article class="pcard">
-      <div class="pcard__img-wrap">
-        <img src="images/p2-toner.jpg" alt="">
-        <button class="pcard__add" aria-label="カートに追加">+</button>
-      </div>
+      <div class="pcard__img-wrap"><img src="images/p2-toner.jpg" alt=""><button class="pcard__add" aria-label="Add">+</button></div>
       <p class="pcard__cat">Toner</p>
       <h3 class="pcard__name">Hinoki Mist</h3>
-      <p class="pcard__desc">青森ヒバの香るバランスミスト</p>
+      <p class="pcard__desc" data-jp="青森ヒバの香るバランスミスト" data-en="Balancing mist scented with Aomori hiba">青森ヒバの香るバランスミスト</p>
       <p class="pcard__price">¥4,200 <small>/ 120ml</small></p>
     </article>
 
     <article class="pcard">
-      <div class="pcard__img-wrap">
-        <span class="pcard__badge">NEW</span>
-        <img src="images/p3-serum.jpg" alt="">
-        <button class="pcard__add" aria-label="カートに追加">+</button>
-      </div>
+      <div class="pcard__img-wrap"><span class="pcard__badge">NEW</span><img src="images/p3-serum.jpg" alt=""><button class="pcard__add" aria-label="Add">+</button></div>
       <p class="pcard__cat">Serum</p>
       <h3 class="pcard__name">Light Serum 04</h3>
-      <p class="pcard__desc">ナイアシンアミド5%・夜の集中ケア</p>
+      <p class="pcard__desc" data-jp="ナイアシンアミド5%・夜の集中ケア" data-en="5% Niacinamide · nighttime concentrate">ナイアシンアミド5%・夜の集中ケア</p>
       <p class="pcard__price">¥6,800 <small>/ 30ml</small></p>
     </article>
 
     <article class="pcard">
-      <div class="pcard__img-wrap">
-        <img src="images/p4-moisturizer.jpg" alt="">
-        <button class="pcard__add" aria-label="カートに追加">+</button>
-      </div>
+      <div class="pcard__img-wrap"><img src="images/p4-moisturizer.jpg" alt=""><button class="pcard__add" aria-label="Add">+</button></div>
       <p class="pcard__cat">Moisturizer</p>
       <h3 class="pcard__name">Daily Veil</h3>
-      <p class="pcard__desc">朝のうるおいを閉じ込める乳液</p>
+      <p class="pcard__desc" data-jp="朝のうるおいを閉じ込める乳液" data-en="A morning emulsion that locks in moisture">朝のうるおいを閉じ込める乳液</p>
       <p class="pcard__price">¥5,400 <small>/ 50ml</small></p>
     </article>
   </div>
 </section>
 
-<!-- STORY -->
 <section class="story" id="story">
   <div class="story__img" style="background-image:url('images/brand.jpg')"></div>
   <div class="story__txt">
     <span class="kicker">— Brand Philosophy</span>
-    <h2 class="h-section" style="margin-bottom:32px">"足すこと"より、<br>"引くこと"を。</h2>
-    <p>AURAは、肌のために必要なものだけを残す、ミニマルスキンケアブランドです。</p>
-    <p>香料、着色料、エタノール。よく使われる化粧品成分の中には、肌が本当に必要としているとは限らないものがあります。私たちは、何を残し、何を引くか。素材ひとつひとつに向き合い、選ぶことから始めました。</p>
-    <p>自然由来の原料で、できるだけシンプルに。続けられる価格で、生まれ変わる手応えを。それがAURAの考える、毎日のスキンケアです。</p>
-    <div class="story__sig">— Founder, Mio Tanaka</div>
+    <h2 class="h-section" style="margin-bottom:32px"
+      data-jp-html="&quot;足すこと&quot;より、<br>&quot;引くこと&quot;を。"
+      data-en-html="Subtract more<br>than you add."
+    >"足すこと"より、<br>"引くこと"を。</h2>
+    <p data-jp="AURAは、肌のために必要なものだけを残す、ミニマルスキンケアブランドです。"
+       data-en="AURA is a minimal skincare brand that keeps only what your skin truly needs.">AURAは、肌のために必要なものだけを残す、ミニマルスキンケアブランドです。</p>
+    <p data-jp="香料、着色料、エタノール。よく使われる化粧品成分の中には、肌が本当に必要としているとは限らないものがあります。私たちは、何を残し、何を引くか。素材ひとつひとつに向き合い、選ぶことから始めました。"
+       data-en="Fragrance, colorant, ethanol — common cosmetic ingredients aren't always what skin actually needs. We started by asking, ingredient by ingredient, what to keep and what to leave out.">香料、着色料、エタノール。よく使われる化粧品成分の中には、肌が本当に必要としているとは限らないものがあります。私たちは、何を残し、何を引くか。素材ひとつひとつに向き合い、選ぶことから始めました。</p>
+    <p data-jp="自然由来の原料で、できるだけシンプルに。続けられる価格で、生まれ変わる手応えを。それがAURAの考える、毎日のスキンケアです。"
+       data-en="Natural ingredients, kept as simple as possible. Sustainable pricing, with results you can feel. This is what AURA means by daily skincare.">自然由来の原料で、できるだけシンプルに。続けられる価格で、生まれ変わる手応えを。それがAURAの考える、毎日のスキンケアです。</p>
+    <div class="story__sig" data-jp="— Founder, Mio Tanaka" data-en="— Founder, Mio Tanaka">— Founder, Mio Tanaka</div>
   </div>
 </section>
 
-<!-- INGREDIENTS -->
 <section class="ing">
   <div class="container">
     <div class="ing__head">
       <span class="kicker">— Key Ingredients</span>
-      <h2 class="h-section">日本の自然から、<br>選び抜いた3つ。</h2>
-      <p class="ing__lead lead">国産農家との直接取引で、原料の生産から品質を確かめています。栽培方法、抽出方法、すべて公開しています。</p>
+      <h2 class="h-section"
+        data-jp-html="日本の自然から、<br>選び抜いた3つ。"
+        data-en-html="Three ingredients,<br>chosen from Japan's nature."
+      >日本の自然から、<br>選び抜いた3つ。</h2>
+      <p class="ing__lead lead"
+        data-jp="国産農家との直接取引で、原料の生産から品質を確かめています。栽培方法、抽出方法、すべて公開しています。"
+        data-en="We work directly with Japanese growers to verify quality from cultivation onward. Every growing and extraction method is fully disclosed."
+      >国産農家との直接取引で、原料の生産から品質を確かめています。栽培方法、抽出方法、すべて公開しています。</p>
     </div>
     <div class="ing__list">
       <article class="ing-item">
         <p class="ing-item__num">01</p>
-        <h3 class="ing-item__name">米ぬか発酵エキス</h3>
+        <h3 class="ing-item__name" data-jp="米ぬか発酵エキス" data-en="Rice Bran Ferment Extract">米ぬか発酵エキス</h3>
         <p class="ing-item__lat">Rice Bran Ferment / 新潟</p>
-        <p class="ing-item__desc">日本酒の蔵元から分けていただく、米ぬかの発酵エキス。アミノ酸とビタミンEが、肌の角層をやさしく整えます。</p>
+        <p class="ing-item__desc"
+          data-jp="日本酒の蔵元から分けていただく、米ぬかの発酵エキス。アミノ酸とビタミンEが、肌の角層をやさしく整えます。"
+          data-en="Fermented rice bran shared by sake breweries. Amino acids and vitamin E gently rebalance the stratum corneum."
+        >日本酒の蔵元から分けていただく、米ぬかの発酵エキス。アミノ酸とビタミンEが、肌の角層をやさしく整えます。</p>
       </article>
       <article class="ing-item">
         <p class="ing-item__num">02</p>
-        <h3 class="ing-item__name">青森ヒバ精油</h3>
+        <h3 class="ing-item__name" data-jp="青森ヒバ精油" data-en="Aomori Hiba Essential Oil">青森ヒバ精油</h3>
         <p class="ing-item__lat">Hinoki Asunaro / 青森</p>
-        <p class="ing-item__desc">樹齢200年以上の青森ヒバから蒸留した精油。森林浴のような香りと、肌の清潔を保つヒノキチオールを含みます。</p>
+        <p class="ing-item__desc"
+          data-jp="樹齢200年以上の青森ヒバから蒸留した精油。森林浴のような香りと、肌の清潔を保つヒノキチオールを含みます。"
+          data-en="Distilled from Aomori hiba over 200 years old. A forest-bath scent, plus hinokitiol that keeps skin clean."
+        >樹齢200年以上の青森ヒバから蒸留した精油。森林浴のような香りと、肌の清潔を保つヒノキチオールを含みます。</p>
       </article>
       <article class="ing-item">
         <p class="ing-item__num">03</p>
-        <h3 class="ing-item__name">屋久島サザンカ油</h3>
+        <h3 class="ing-item__name" data-jp="屋久島サザンカ油" data-en="Yakushima Sasanqua Oil">屋久島サザンカ油</h3>
         <p class="ing-item__lat">Camellia Sasanqua / 屋久島</p>
-        <p class="ing-item__desc">屋久島の急斜面で育つサザンカの実から低温圧搾。オレイン酸80%以上、人の皮脂に近い構造で角層になじみます。</p>
+        <p class="ing-item__desc"
+          data-jp="屋久島の急斜面で育つサザンカの実から低温圧搾。オレイン酸80%以上、人の皮脂に近い構造で角層になじみます。"
+          data-en="Cold-pressed from sasanqua nuts grown on Yakushima's steep slopes. Over 80% oleic acid — close in structure to human sebum, so it absorbs naturally."
+        >屋久島の急斜面で育つサザンカの実から低温圧搾。オレイン酸80%以上、人の皮脂に近い構造で角層になじみます。</p>
       </article>
     </div>
   </div>
 </section>
 
-<!-- FREE FROM -->
 <section class="free">
   <p class="free__head">FREE-FROM DECLARATION</p>
   <ul class="free__list">
-    <li>パラベン</li>
-    <li>合成香料</li>
-    <li>合成着色料</li>
-    <li>鉱物油</li>
-    <li>エタノール</li>
-    <li>動物実験</li>
+    <li data-jp="パラベン" data-en="Parabens">パラベン</li>
+    <li data-jp="合成香料" data-en="Synthetic Fragrance">合成香料</li>
+    <li data-jp="合成着色料" data-en="Synthetic Colorants">合成着色料</li>
+    <li data-jp="鉱物油" data-en="Mineral Oil">鉱物油</li>
+    <li data-jp="エタノール" data-en="Ethanol">エタノール</li>
+    <li data-jp="動物実験" data-en="Animal Testing">動物実験</li>
   </ul>
 </section>
 
-<!-- JOURNAL -->
 <section class="journal container" id="journal">
   <div class="journal__head">
     <div>
       <span class="kicker">— Journal</span>
-      <h2 class="h-section">読みもの。</h2>
+      <h2 class="h-section" data-jp="読みもの。" data-en="Reading.">読みもの。</h2>
     </div>
-    <a href="#" class="lnk">すべての記事</a>
+    <a href="#" class="lnk" data-jp="すべての記事" data-en="View all articles">すべての記事</a>
   </div>
   <div class="journal__grid">
     <article class="jcard">
       <div class="jcard__img" style="background-image:url('images/journal-1.jpg')"></div>
       <p class="jcard__date">2026.04.18</p>
       <p class="jcard__cat">Ingredients</p>
-      <h3 class="jcard__title">米ぬか発酵エキスができるまで — 新潟・佐渡の蔵元へ。</h3>
-      <p class="jcard__excerpt">AURAの主成分のひとつ、米ぬか発酵エキスは新潟県佐渡市の小さな蔵元から…</p>
+      <h3 class="jcard__title"
+        data-jp="米ぬか発酵エキスができるまで — 新潟・佐渡の蔵元へ。"
+        data-en="Inside our Niigata sake brewery — how rice bran ferment is made."
+      >米ぬか発酵エキスができるまで — 新潟・佐渡の蔵元へ。</h3>
+      <p class="jcard__excerpt"
+        data-jp="AURAの主成分のひとつ、米ぬか発酵エキスは新潟県佐渡市の小さな蔵元から…"
+        data-en="One of AURA's core ingredients comes from a small brewery in Sado, Niigata…"
+      >AURAの主成分のひとつ、米ぬか発酵エキスは新潟県佐渡市の小さな蔵元から…</p>
     </article>
     <article class="jcard">
       <div class="jcard__img" style="background-image:url('images/ingredient-1.jpg')"></div>
       <p class="jcard__date">2026.04.05</p>
       <p class="jcard__cat">Ritual</p>
-      <h3 class="jcard__title">朝の3分、夜の5分。AURAが提案するミニマルなお手入れ。</h3>
-      <p class="jcard__excerpt">スキンケアは「やればやるほど良い」ものではありません。むしろ、引き算で…</p>
+      <h3 class="jcard__title"
+        data-jp="朝の3分、夜の5分。AURAが提案するミニマルなお手入れ。"
+        data-en="3 minutes in the morning, 5 at night — AURA's minimal ritual."
+      >朝の3分、夜の5分。AURAが提案するミニマルなお手入れ。</h3>
+      <p class="jcard__excerpt"
+        data-jp="スキンケアは「やればやるほど良い」ものではありません。むしろ、引き算で…"
+        data-en="More skincare isn't always better. Often, less is more…"
+      >スキンケアは「やればやるほど良い」ものではありません。むしろ、引き算で…</p>
     </article>
     <article class="jcard">
       <div class="jcard__img" style="background-image:url('images/lifestyle.jpg')"></div>
       <p class="jcard__date">2026.03.22</p>
       <p class="jcard__cat">Editor's Note</p>
-      <h3 class="jcard__title">パッケージを再生紙にした理由。サステナブルとは何か。</h3>
-      <p class="jcard__excerpt">AURAのパッケージは、すべて再生紙とリサイクルガラスで作られています。決して…</p>
+      <h3 class="jcard__title"
+        data-jp="パッケージを再生紙にした理由。サステナブルとは何か。"
+        data-en="Why we chose recycled paper — and what sustainability really means."
+      >パッケージを再生紙にした理由。サステナブルとは何か。</h3>
+      <p class="jcard__excerpt"
+        data-jp="AURAのパッケージは、すべて再生紙とリサイクルガラスで作られています。決して…"
+        data-en="All AURA packaging is made from recycled paper and glass. Not just because…"
+      >AURAのパッケージは、すべて再生紙とリサイクルガラスで作られています。決して…</p>
     </article>
   </div>
 </section>
 
-<!-- NEWSLETTER -->
 <section class="news">
   <div class="news__inner">
     <span class="kicker">— Newsletter</span>
-    <h2 class="news__title">毎月一通だけの、ご挨拶。</h2>
-    <p class="news__lead">新作のお知らせ、原料の話、季節のスキンケア。毎月一通だけ、丁寧にお送りします。</p>
-    <form class="news__form" onsubmit="event.preventDefault(); alert('（デモ）ご登録ありがとうございました。');">
+    <h2 class="news__title" data-jp="毎月一通だけの、ご挨拶。" data-en="One letter, once a month.">毎月一通だけの、ご挨拶。</h2>
+    <p class="news__lead"
+      data-jp="新作のお知らせ、原料の話、季節のスキンケア。毎月一通だけ、丁寧にお送りします。"
+      data-en="New launches, ingredient stories, seasonal skincare — one carefully written email per month."
+    >新作のお知らせ、原料の話、季節のスキンケア。毎月一通だけ、丁寧にお送りします。</p>
+    <form class="news__form" onsubmit="event.preventDefault(); alert((window.AURA_I18N&&AURA_I18N.current==='en')?'(Demo) Thank you for subscribing.':'（デモ）ご登録ありがとうございました。');">
       <input type="email" placeholder="your@email.com" required>
-      <button type="submit">登録 →</button>
+      <button type="submit" data-jp="登録 →" data-en="Subscribe →">登録 →</button>
     </form>
-    <p class="news__small">配信解除はいつでも可能です。プライバシーポリシーに同意したものとみなします。</p>
+    <p class="news__small"
+      data-jp="配信解除はいつでも可能です。プライバシーポリシーに同意したものとみなします。"
+      data-en="You can unsubscribe at any time. By subscribing, you agree to our privacy policy."
+    >配信解除はいつでも可能です。プライバシーポリシーに同意したものとみなします。</p>
   </div>
 </section>
 
-<!-- FOOTER -->
 <footer class="ft">
   <div class="ft__inner">
     <div class="ft__top">
       <div class="ft__brand">
         <span class="logo">AURA</span>
-        <p>国産自然由来原料 × 透明な処方。<br>"光は、肌から。" を合言葉に、<br>必要なものだけを残すスキンケアを作っています。</p>
+        <p
+          data-jp-html="国産自然由来原料 × 透明な処方。<br>&quot;光は、肌から。&quot; を合言葉に、<br>必要なものだけを残すスキンケアを作っています。"
+          data-en-html="Natural Japanese ingredients × transparent formulation.<br>“Light comes from within.” —<br>Skincare distilled to only what your skin needs."
+        >国産自然由来原料 × 透明な処方。<br>"光は、肌から。" を合言葉に、<br>必要なものだけを残すスキンケアを作っています。</p>
       </div>
       <div class="ft__col">
         <h4>Shop</h4>
@@ -287,7 +323,7 @@
       <div class="legal">
         <a href="#">Terms</a>
         <a href="#">Privacy</a>
-        <a href="#">特定商取引法</a>
+        <a href="#" data-jp="特定商取引法" data-en="Commercial Transactions">特定商取引法</a>
       </div>
     </div>
   </div>

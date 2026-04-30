@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Thank You — AURA</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Inter:wght@300;400;500;600&family=Noto+Serif+JP:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="product.css">
+<script src="i18n.js"></script>
+<style>
+.success{min-height:100vh;display:grid;place-items:center;background:var(--bg);padding:80px 24px}
+.success__card{max-width:520px;width:100%;text-align:center;background:var(--paper);padding:56px 44px;border:1px solid var(--line)}
+.success__check{width:72px;height:72px;border-radius:50%;background:#10B981;color:#fff;display:grid;place-items:center;margin:0 auto 28px;font-size:2rem;animation:pop .6s cubic-bezier(.2,.9,.3,1.4)}
+@keyframes pop{from{transform:scale(0);opacity:0}to{transform:scale(1);opacity:1}}
+.success__kicker{font-family:var(--serif);font-style:italic;font-size:0.85rem;letter-spacing:0.2em;color:var(--clay-d);margin-bottom:12px;text-transform:uppercase}
+.success__title{font-family:var(--serif);font-size:clamp(1.8rem,3vw,2.4rem);font-weight:400;color:var(--ink);margin-bottom:18px;letter-spacing:0.02em}
+.success__lead{font-family:var(--jp-serif);font-size:0.95rem;line-height:2;color:var(--ink-soft);margin-bottom:36px}
+.success__order{background:var(--bg-2);padding:24px 28px;text-align:left;border-left:3px solid var(--clay);margin-bottom:36px}
+.success__order-row{display:flex;justify-content:space-between;align-items:baseline;padding:8px 0;font-family:var(--jp-serif);font-size:0.88rem}
+.success__order-row + .success__order-row{border-top:1px dashed var(--line)}
+.success__order-row span:first-child{color:var(--ink-soft)}
+.success__order-row span:last-child{color:var(--ink);font-family:var(--serif)}
+.success__order-row.total{padding-top:14px;margin-top:6px;border-top:1px solid var(--line);font-size:1rem}
+.success__order-row.total span:last-child{font-size:1.2rem;font-weight:500}
+.success__perks{display:flex;flex-direction:column;gap:10px;margin-bottom:32px;font-size:0.82rem;color:var(--ink-soft);font-family:var(--jp-serif)}
+.success__perks li{display:flex;align-items:flex-start;gap:10px;justify-content:flex-start;text-align:left}
+.success__perks span{color:var(--clay);font-size:0.78rem;flex-shrink:0;margin-top:2px}
+.success__btns{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+.success__demo-note{margin-top:36px;padding:14px 18px;background:#FAF6EE;border-left:3px solid #635BFF;font-size:0.74rem;color:#3C4257;font-family:var(--sans);text-align:left;line-height:1.7}
+.success__demo-note b{color:#635BFF}
+</style>
+</head>
+<body>
+
+<!-- Portfolio Demo Banner -->
+<div class="demo-banner">
+  <span class="demo-banner__pill">PORTFOLIO DEMO</span>
+  <span class="demo-banner__text"
+    data-jp="これは架空ブランド「AURA」のポートフォリオサイトです。実際の購入・決済は発生しません。"
+    data-en="A portfolio piece — AURA is a fictional brand. No real purchases or payments occur."
+  >これは架空ブランド「AURA」のポートフォリオサイトです。実際の購入・決済は発生しません。</span>
+</div>
+
+<div class="bar"
+  data-jp="ご注文を承りました · 配送状況はメールにてご案内いたします"
+  data-en="Order received · Shipping updates will be sent via email"
+>ご注文を承りました · 配送状況はメールにてご案内いたします</div>
+
+<header class="hd">
+  <div class="hd__inner">
+    <div class="hd__util" style="justify-content:flex-start">
+      <button class="lang-toggle" aria-label="Switch language"><b>JP</b> <span style="opacity:0.4">/ EN</span></button>
+    </div>
+    <a href="index.html" class="hd__logo">AURA</a>
+    <div class="hd__util">
+      <a href="shop.html" data-jp="SHOP" data-en="SHOP">SHOP</a>
+      <button data-jp="検索" data-en="SEARCH">検索</button>
+      <button class="hd__cart"><span data-jp="カート" data-en="CART">カート</span> <span class="hd__cart-count">0</span></button>
+    </div>
+  </div>
+</header>
+
+<section class="success">
+  <div class="success__card">
+    <div class="success__check">✓</div>
+    <p class="success__kicker">— Thank You</p>
+    <h1 class="success__title"
+      data-jp="ご注文ありがとうございます"
+      data-en="Thank You for Your Order"
+    >ご注文ありがとうございます</h1>
+    <p class="success__lead"
+      data-jp-html="決済が完了いたしました。<br>ご注文内容の詳細を、ご登録のメールアドレス宛にお送りしております。"
+      data-en-html="Your payment has been received.<br>An order confirmation has been sent to your registered email."
+    >決済が完了いたしました。<br>ご注文内容の詳細を、ご登録のメールアドレス宛にお送りしております。</p>
+
+    <div class="success__order">
+      <div class="success__order-row">
+        <span data-jp="商品" data-en="Product">商品</span><span id="o-product">Light Serum 04</span>
+      </div>
+      <div class="success__order-row">
+        <span data-jp="サイズ" data-en="Size">サイズ</span><span id="o-size">30ml</span>
+      </div>
+      <div class="success__order-row">
+        <span data-jp="数量" data-en="Quantity">数量</span><span id="o-qty">1</span>
+      </div>
+      <div class="success__order-row">
+        <span data-jp="注文番号" data-en="Order ID">注文番号</span><span id="o-id">—</span>
+      </div>
+      <div class="success__order-row total">
+        <span data-jp="お支払い金額" data-en="Total Paid">お支払い金額</span><span id="o-total">¥6,800</span>
+      </div>
+    </div>
+
+    <ul class="success__perks">
+      <li><span>✦</span><span data-jp="3〜5営業日以内に発送いたします" data-en="Ships within 3–5 business days">3〜5営業日以内に発送いたします</span></li>
+      <li><span>✦</span><span data-jp="配送中の状況は追跡番号でご確認いただけます" data-en="Track your shipment with the provided tracking number">配送中の状況は追跡番号でご確認いただけます</span></li>
+      <li><span>✦</span><span data-jp="30日間返金保証 — お肌に合わない場合は全額返金" data-en="30-day money-back guarantee if it doesn't suit your skin">30日間返金保証 — お肌に合わない場合は全額返金</span></li>
+    </ul>
+
+    <div class="success__btns">
+      <a href="shop.html" class="btn btn--ghost" data-jp="買い物を続ける" data-en="Continue Shopping">買い物を続ける</a>
+      <a href="index.html" class="btn" data-jp="トップへ戻る" data-en="Back to Home">トップへ戻る</a>
+    </div>
+
+    <div class="success__demo-note"
+      data-jp-html="<b>🔐 これは Stripe テストモードのデモです</b><br>実際の決済・配送は発生いたしません。Stripe Checkout の体験を再現したポートフォリオデモです。"
+      data-en-html="<b>🔐 Stripe test mode demo</b><br>No real payment or shipment is processed. This is a portfolio demo recreating the Stripe Checkout experience."
+    ><b>🔐 これは Stripe テストモードのデモです</b><br>実際の決済・配送は発生いたしません。Stripe Checkout の体験を再現したポートフォリオデモです。</div>
+  </div>
+</section>
+
+<script>
+const params = new URLSearchParams(location.search);
+const size = params.get('size') || '30ml';
+const qty = parseInt(params.get('qty') || '1');
+const total = parseInt(params.get('total') || '6800');
+document.getElementById('o-size').textContent = size;
+document.getElementById('o-qty').textContent = qty;
+document.getElementById('o-total').textContent = '¥' + total.toLocaleString();
+const id = 'AU-' + Date.now().toString(36).toUpperCase() + '-' + Math.floor(Math.random()*9999).toString().padStart(4,'0');
+document.getElementById('o-id').textContent = id;
+</script>
+
+</body>
+</html>

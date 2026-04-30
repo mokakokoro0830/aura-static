@@ -9,21 +9,35 @@
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Inter:wght@300;400;500;600&family=Noto+Serif+JP:wght@300;400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="styles.css">
 <link rel="stylesheet" href="product.css">
+<script src="https://js.stripe.com/v3/"></script>
+<script src="i18n.js"></script>
 </head>
 <body>
 
-<div class="bar">
-  ¥10,000以上のご注文で送料無料 <span>·</span> 30日間返金保証
+<!-- Portfolio Demo Banner -->
+<div class="demo-banner">
+  <span class="demo-banner__pill">PORTFOLIO DEMO</span>
+  <span class="demo-banner__text"
+    data-jp="これは架空ブランド「AURA」のポートフォリオサイトです。実際の購入・決済は発生しません。"
+    data-en="A portfolio piece — AURA is a fictional brand. No real purchases or payments occur."
+  >これは架空ブランド「AURA」のポートフォリオサイトです。実際の購入・決済は発生しません。</span>
 </div>
+
+<div class="bar"
+  data-jp-html="¥10,000以上のご注文で送料無料 <span>·</span> 30日間返金保証"
+  data-en-html="Free shipping on orders over ¥10,000 <span>·</span> 30-day money-back guarantee"
+>¥10,000以上のご注文で送料無料 <span>·</span> 30日間返金保証</div>
 
 <header class="hd">
   <div class="hd__inner">
-    <div class="hd__util" style="justify-content:flex-start"><a href="#">JP / EN</a></div>
+    <div class="hd__util" style="justify-content:flex-start">
+      <button class="lang-toggle" aria-label="Switch language"><b>JP</b> <span style="opacity:0.4">/ EN</span></button>
+    </div>
     <a href="index.html" class="hd__logo">AURA</a>
     <div class="hd__util">
-      <a href="shop.html">SHOP</a>
-      <button>SEARCH</button>
-      <button class="hd__cart">CART <span class="hd__cart-count">2</span></button>
+      <a href="shop.html" data-jp="SHOP" data-en="SHOP">SHOP</a>
+      <button data-jp="検索" data-en="SEARCH">検索</button>
+      <button class="hd__cart"><span data-jp="カート" data-en="CART">カート</span> <span class="hd__cart-count">2</span></button>
     </div>
   </div>
 </header>
@@ -32,9 +46,9 @@
 <section class="pdp">
   <div class="container">
     <p class="bread">
-      <a href="index.html">Home</a><span>/</span>
-      <a href="shop.html">Shop</a><span>/</span>
-      <a href="shop.html#serum">Serum</a><span>/</span>
+      <a href="index.html" data-jp="ホーム" data-en="Home">ホーム</a><span>/</span>
+      <a href="shop.html" data-jp="ショップ" data-en="Shop">ショップ</a><span>/</span>
+      <a href="shop.html#serum" data-jp="セラム" data-en="Serum">セラム</a><span>/</span>
       <span>Light Serum 04</span>
     </p>
 
@@ -55,94 +69,137 @@
 
       <!-- Info -->
       <div class="pdp__info">
-        <p class="pdp__cat">Serum &nbsp;·&nbsp; 夜の集中ケア</p>
+        <p class="pdp__cat"
+          data-jp="Serum &nbsp;·&nbsp; 夜の集中ケア"
+          data-en="Serum &nbsp;·&nbsp; Night-Time Concentrate"
+        >Serum &nbsp;·&nbsp; 夜の集中ケア</p>
         <h1 class="pdp__title">Light Serum 04</h1>
-        <p class="pdp__sub">— ナイアシンアミド5% × 米ぬか発酵エキス</p>
+        <p class="pdp__sub"
+          data-jp="— ナイアシンアミド5% × 米ぬか発酵エキス"
+          data-en="— 5% Niacinamide × Fermented Rice Bran Extract"
+        >— ナイアシンアミド5% × 米ぬか発酵エキス</p>
 
         <div class="pdp__rating">
           <span class="stars" aria-label="4.8 stars">★ ★ ★ ★ ★</span>
           <span class="rating-num">4.8</span>
-          <a href="#reviews">128件のレビュー</a>
+          <a href="#reviews" data-jp="128件のレビュー" data-en="128 reviews">128件のレビュー</a>
         </div>
 
-        <p class="pdp__price">¥6,800 <small>（税込・30ml）</small></p>
+        <p class="pdp__price"
+          data-jp-html="¥6,800 <small>（税込・30ml）</small>"
+          data-en-html="¥6,800 <small>(tax included · 30ml)</small>"
+        >¥6,800 <small>（税込・30ml）</small></p>
 
-        <p class="pdp__lead">
-          肌の透明感とハリを同時にサポートする、夜の集中セラム。<br>
-          ナイアシンアミドが毛穴にアプローチし、米ぬか発酵エキスがやわらかく整える。<br>
-          軽やかなテクスチャーで、次に重ねるアイテムを邪魔しません。
-        </p>
+        <p class="pdp__lead"
+          data-jp-html="肌の透明感とハリを同時にサポートする、夜の集中セラム。<br>ナイアシンアミドが毛穴にアプローチし、米ぬか発酵エキスがやわらかく整える。<br>軽やかなテクスチャーで、次に重ねるアイテムを邪魔しません。"
+          data-en-html="A nighttime concentrate that supports both clarity and firmness.<br>Niacinamide refines pores while fermented rice bran softens and balances the skin.<br>The lightweight texture leaves room for whatever comes next in your routine."
+        >肌の透明感とハリを同時にサポートする、夜の集中セラム。<br>ナイアシンアミドが毛穴にアプローチし、米ぬか発酵エキスがやわらかく整える。<br>軽やかなテクスチャーで、次に重ねるアイテムを邪魔しません。</p>
 
         <!-- Size selection -->
         <div class="pdp__opts">
-          <p class="opt-label">サイズ</p>
+          <p class="opt-label" data-jp="サイズ" data-en="Size">サイズ</p>
           <div class="opt-row">
-            <button class="opt is-active">30ml &nbsp;<small>¥6,800</small></button>
-            <button class="opt">15ml ミニ &nbsp;<small>¥3,800</small></button>
+            <button class="opt is-active" data-price="6800" data-size="30ml">30ml &nbsp;<small>¥6,800</small></button>
+            <button class="opt" data-price="3800" data-size="15ml"
+              data-jp-html="15ml ミニ &nbsp;<small>¥3,800</small>"
+              data-en-html="15ml Mini &nbsp;<small>¥3,800</small>"
+            >15ml ミニ &nbsp;<small>¥3,800</small></button>
           </div>
         </div>
 
-        <!-- Quantity + Add to cart -->
+        <!-- Quantity + Buy Now -->
         <div class="pdp__qty-row">
           <div class="qty">
-            <button aria-label="減らす">−</button>
-            <span>1</span>
-            <button aria-label="増やす">+</button>
+            <button aria-label="−" id="qty-minus">−</button>
+            <span id="qty-display">1</span>
+            <button aria-label="+" id="qty-plus">+</button>
           </div>
-          <button class="btn btn--lg btn--full" onclick="alert('（デモ）カートに追加しました')">カートに追加 — ¥6,800</button>
+          <button class="btn btn--lg btn--full" id="buy-btn">
+            <span class="buy-btn__demo-tag">DEMO</span>
+            <span id="buy-label">購入する — ¥6,800</span>
+          </button>
+        </div>
+
+        <!-- Stripe Test Mode Notice -->
+        <div class="stripe-notice">
+          <p class="stripe-notice__title"
+            data-jp="🔐 これはポートフォリオデモです / Portfolio Demo"
+            data-en="🔐 Portfolio Demo — Test Checkout"
+          >🔐 これはポートフォリオデモです / Portfolio Demo</p>
+          <p class="stripe-notice__body"
+            data-jp-html="購入ボタンを押すと <b>Stripe Checkout 風のデモモーダル</b>が開きます。<br><b>実際の決済・課金は一切発生しません。</b>架空ブランドのデモ動作です。<br><span style='opacity:0.7;font-size:0.92em'>参考：本物の Stripe テスト時はカード番号 <code>4242 4242 4242 4242</code> を使用します</span>"
+            data-en-html="Clicking the Buy button opens a <b>Stripe Checkout-style demo modal</b>.<br><b>No actual payment is processed.</b> This is a fictional brand demo.<br><span style='opacity:0.7;font-size:0.92em'>FYI: real Stripe test cards use the number <code>4242 4242 4242 4242</code></span>"
+          >購入ボタンを押すと <b>Stripe Checkout 風のデモモーダル</b>が開きます。<br><b>実際の決済・課金は一切発生しません。</b>架空ブランドのデモ動作です。<br><span style="opacity:0.7;font-size:0.92em">参考：本物の Stripe テスト時はカード番号 <code>4242 4242 4242 4242</code> を使用します</span></p>
         </div>
 
         <ul class="pdp__perks">
-          <li><span>✦</span> ¥10,000以上で送料無料</li>
-          <li><span>✦</span> 30日間返金保証</li>
-          <li><span>✦</span> パッケージは再生紙とリサイクルガラス</li>
+          <li><span>✦</span> <span data-jp="¥10,000以上で送料無料" data-en="Free shipping on orders over ¥10,000">¥10,000以上で送料無料</span></li>
+          <li><span>✦</span> <span data-jp="30日間返金保証" data-en="30-day money-back guarantee">30日間返金保証</span></li>
+          <li><span>✦</span> <span data-jp="パッケージは再生紙とリサイクルガラス" data-en="Recycled paper & glass packaging">パッケージは再生紙とリサイクルガラス</span></li>
         </ul>
 
         <!-- Tabs -->
         <div class="pdp__tabs">
           <div class="tab-heads">
-            <button class="th is-active" data-tab="t1">特徴</button>
-            <button class="th" data-tab="t2">使い方</button>
-            <button class="th" data-tab="t3">全成分</button>
-            <button class="th" data-tab="t4">配送・返品</button>
+            <button class="th is-active" data-tab="t1" data-jp="特徴" data-en="Features">特徴</button>
+            <button class="th" data-tab="t2" data-jp="使い方" data-en="How to Use">使い方</button>
+            <button class="th" data-tab="t3" data-jp="全成分" data-en="Ingredients">全成分</button>
+            <button class="th" data-tab="t4" data-jp="配送・返品" data-en="Shipping & Returns">配送・返品</button>
           </div>
 
           <div class="tab-panel is-active" id="t1">
-            <h3>機能</h3>
+            <h3 data-jp="機能" data-en="Features">機能</h3>
             <ul class="dot-list">
-              <li>ナイアシンアミド 5% 配合 — 毛穴・キメ・ハリにアプローチ</li>
-              <li>米ぬか発酵エキス（新潟）— アミノ酸とビタミンEで角層を整える</li>
-              <li>無香料・無着色・パラベンフリー</li>
-              <li>1ml = 約20プッシュ。30ml で約2ヶ月分</li>
+              <li data-jp="ナイアシンアミド 5% 配合 — 毛穴・キメ・ハリにアプローチ"
+                  data-en="5% Niacinamide — addresses pores, texture, and firmness">ナイアシンアミド 5% 配合 — 毛穴・キメ・ハリにアプローチ</li>
+              <li data-jp="米ぬか発酵エキス（新潟）— アミノ酸とビタミンEで角層を整える"
+                  data-en="Fermented rice bran extract (Niigata) — amino acids and vitamin E balance the stratum corneum">米ぬか発酵エキス（新潟）— アミノ酸とビタミンEで角層を整える</li>
+              <li data-jp="無香料・無着色・パラベンフリー"
+                  data-en="Fragrance-free · color-free · paraben-free">無香料・無着色・パラベンフリー</li>
+              <li data-jp="1ml = 約20プッシュ。30ml で約2ヶ月分"
+                  data-en="~20 pumps per ml. 30ml = ~2 months of use">1ml = 約20プッシュ。30ml で約2ヶ月分</li>
             </ul>
           </div>
 
           <div class="tab-panel" id="t2">
-            <h3>使い方</h3>
+            <h3 data-jp="使い方" data-en="How to Use">使い方</h3>
             <ol class="num-list">
-              <li><b>洗顔・トナー後の清潔な肌へ。</b>夜のお手入れに2-3滴。</li>
-              <li>手のひらで温め、顔全体になじませます。</li>
-              <li>気になる部分には重ね付けを。</li>
-              <li>その後、モイスチャライザーで蓋をします。</li>
+              <li data-jp-html="<b>洗顔・トナー後の清潔な肌へ。</b>夜のお手入れに2-3滴。"
+                  data-en-html="<b>Apply to clean skin after cleansing and toning.</b> 2–3 drops at night."><b>洗顔・トナー後の清潔な肌へ。</b>夜のお手入れに2-3滴。</li>
+              <li data-jp="手のひらで温め、顔全体になじませます。"
+                  data-en="Warm in your palms and press into the entire face.">手のひらで温め、顔全体になじませます。</li>
+              <li data-jp="気になる部分には重ね付けを。"
+                  data-en="Layer on areas of concern.">気になる部分には重ね付けを。</li>
+              <li data-jp="その後、モイスチャライザーで蓋をします。"
+                  data-en="Seal in with your moisturizer.">その後、モイスチャライザーで蓋をします。</li>
             </ol>
-            <p class="note">※ 最初の1週間は2日に1回からお試しください。</p>
+            <p class="note" data-jp="※ 最初の1週間は2日に1回からお試しください。"
+               data-en="* For the first week, start with every other night.">※ 最初の1週間は2日に1回からお試しください。</p>
           </div>
 
           <div class="tab-panel" id="t3">
-            <h3>全成分</h3>
-            <p class="ingredients">
-              水、グリセリン、ナイアシンアミド、コメヌカ発酵液、ヒアルロン酸Na、パンテノール、トコフェロール、グリチルリチン酸2K、フェノキシエタノール、エチルヘキシルグリセリン、クエン酸Na、クエン酸、キサンタンガム、PEG-60水添ヒマシ油
-            </p>
-            <p class="note">※ ナイアシンアミドは初回ご使用時に一時的な赤みが出る場合がございます。</p>
+            <h3 data-jp="全成分" data-en="Full Ingredient List">全成分</h3>
+            <p class="ingredients"
+              data-jp="水、グリセリン、ナイアシンアミド、コメヌカ発酵液、ヒアルロン酸Na、パンテノール、トコフェロール、グリチルリチン酸2K、フェノキシエタノール、エチルヘキシルグリセリン、クエン酸Na、クエン酸、キサンタンガム、PEG-60水添ヒマシ油"
+              data-en="Water, Glycerin, Niacinamide, Rice Bran Ferment Filtrate, Sodium Hyaluronate, Panthenol, Tocopherol, Dipotassium Glycyrrhizate, Phenoxyethanol, Ethylhexylglycerin, Sodium Citrate, Citric Acid, Xanthan Gum, PEG-60 Hydrogenated Castor Oil"
+            >水、グリセリン、ナイアシンアミド、コメヌカ発酵液、ヒアルロン酸Na、パンテノール、トコフェロール、グリチルリチン酸2K、フェノキシエタノール、エチルヘキシルグリセリン、クエン酸Na、クエン酸、キサンタンガム、PEG-60水添ヒマシ油</p>
+            <p class="note"
+              data-jp="※ ナイアシンアミドは初回ご使用時に一時的な赤みが出る場合がございます。"
+              data-en="* Niacinamide may cause temporary redness on first use."
+            >※ ナイアシンアミドは初回ご使用時に一時的な赤みが出る場合がございます。</p>
           </div>
 
           <div class="tab-panel" id="t4">
-            <h3>配送・返品について</h3>
+            <h3 data-jp="配送・返品について" data-en="Shipping & Returns">配送・返品について</h3>
             <ul class="dot-list">
-              <li><b>配送:</b> 平日14時までのご注文で当日発送。¥10,000以上で送料無料。</li>
-              <li><b>到着目安:</b> 関東・中部圏 翌日 / その他 2-3日</li>
-              <li><b>返品:</b> 開封後30日以内であれば全額返金（合わなかった場合の保証）</li>
-              <li><b>定期便:</b> 60日ごとの自動配送で10%オフ</li>
+              <li data-jp-html="<b>配送:</b> 平日14時までのご注文で当日発送。¥10,000以上で送料無料。"
+                  data-en-html="<b>Shipping:</b> Same-day dispatch for orders before 2pm on weekdays. Free over ¥10,000."><b>配送:</b> 平日14時までのご注文で当日発送。¥10,000以上で送料無料。</li>
+              <li data-jp-html="<b>到着目安:</b> 関東・中部圏 翌日 / その他 2-3日"
+                  data-en-html="<b>Delivery:</b> Next-day in Kanto/Chubu, 2–3 days elsewhere"><b>到着目安:</b> 関東・中部圏 翌日 / その他 2-3日</li>
+              <li data-jp-html="<b>返品:</b> 開封後30日以内であれば全額返金（合わなかった場合の保証）"
+                  data-en-html="<b>Returns:</b> Full refund within 30 days even after opening (if it doesn't suit you)"><b>返品:</b> 開封後30日以内であれば全額返金（合わなかった場合の保証）</li>
+              <li data-jp-html="<b>定期便:</b> 60日ごとの自動配送で10%オフ"
+                  data-en-html="<b>Subscribe:</b> 10% off with auto-delivery every 60 days"><b>定期便:</b> 60日ごとの自動配送で10%オフ</li>
             </ul>
           </div>
         </div>
@@ -155,7 +212,10 @@
 <section class="routine">
   <div class="container">
     <span class="kicker" style="text-align:center;display:block">— Recommended Routine</span>
-    <h2 class="h-section" style="text-align:center;margin-bottom:60px">Light Serum 04 と組み合わせる</h2>
+    <h2 class="h-section" style="text-align:center;margin-bottom:60px"
+      data-jp="Light Serum 04 と組み合わせる"
+      data-en="Pair Light Serum 04 With"
+    >Light Serum 04 と組み合わせる</h2>
     <div class="routine__row">
       <div class="step-card">
         <span class="step-num">01</span>
@@ -189,10 +249,10 @@
         <p class="pcard__price">¥5,400</p>
       </div>
     </div>
-    <p class="routine__total">
-      4点まとめてセットで購入 → <b>¥18,000</b> <small>（通常 ¥20,200 / 11% オフ）</small>
-      <a href="#" class="lnk" style="margin-left:24px">セットで見る</a>
-    </p>
+    <p class="routine__total"
+      data-jp-html="4点まとめてセットで購入 → <b>¥18,000</b> <small>（通常 ¥20,200 / 11% オフ）</small><a href='#' class='lnk' style='margin-left:24px'>セットで見る</a>"
+      data-en-html="Get all four together → <b>¥18,000</b> <small>(normally ¥20,200 / 11% off)</small><a href='#' class='lnk' style='margin-left:24px'>View Set</a>"
+    >4点まとめてセットで購入 → <b>¥18,000</b> <small>（通常 ¥20,200 / 11% オフ）</small><a href="#" class="lnk" style="margin-left:24px">セットで見る</a></p>
   </div>
 </section>
 
@@ -200,11 +260,14 @@
 <section class="reviews container" id="reviews">
   <div class="reviews__head">
     <span class="kicker">— Customer Reviews</span>
-    <h2 class="h-section">128件のレビュー</h2>
+    <h2 class="h-section" data-jp="128件のレビュー" data-en="128 Reviews">128件のレビュー</h2>
     <div class="reviews__rating">
       <span class="rating-big">4.8</span>
       <span class="stars stars--lg">★ ★ ★ ★ ★</span>
-      <span class="rating-meta">「ベタつかない」「香りが心地よい」と高評価</span>
+      <span class="rating-meta"
+        data-jp="「ベタつかない」「香りが心地よい」と高評価"
+        data-en="“Not sticky,” “pleasant scent” — top mentions"
+      >「ベタつかない」「香りが心地よい」と高評価</span>
     </div>
   </div>
   <div class="reviews__list">
@@ -213,31 +276,49 @@
         <span class="stars">★ ★ ★ ★ ★</span>
         <span class="rv__date">2026.04.21</span>
       </div>
-      <h4 class="rv__title">3週間で毛穴が引き締まった</h4>
-      <p class="rv__txt">他社のナイアシンアミド製品も試しましたが、AURAが一番肌に合いました。ベタつかず朝には肌がもっちりしています。香りもほのかで邪魔をしません。リピート確定。</p>
-      <p class="rv__by">Mさん（30代・乾燥肌）— 認証済み購入</p>
+      <h4 class="rv__title" data-jp="3週間で毛穴が引き締まった" data-en="Pores tightened in three weeks">3週間で毛穴が引き締まった</h4>
+      <p class="rv__txt"
+        data-jp="他社のナイアシンアミド製品も試しましたが、AURAが一番肌に合いました。ベタつかず朝には肌がもっちりしています。香りもほのかで邪魔をしません。リピート確定。"
+        data-en="I tried niacinamide products from other brands, but AURA suited my skin best. It's not sticky, and my skin feels plump in the morning. The subtle scent never overwhelms. Definitely repurchasing."
+      >他社のナイアシンアミド製品も試しましたが、AURAが一番肌に合いました。ベタつかず朝には肌がもっちりしています。香りもほのかで邪魔をしません。リピート確定。</p>
+      <p class="rv__by"
+        data-jp="Mさん（30代・乾燥肌）— 認証済み購入"
+        data-en="M (30s · Dry skin) — Verified purchase"
+      >Mさん（30代・乾燥肌）— 認証済み購入</p>
     </article>
     <article class="rv">
       <div class="rv__head">
         <span class="stars">★ ★ ★ ★ ☆</span>
         <span class="rv__date">2026.04.18</span>
       </div>
-      <h4 class="rv__title">パッケージが好き</h4>
-      <p class="rv__txt">中身も良いですが、まずパッケージのミニマルさに惹かれました。洗面台に置いたときの佇まいが整います。ガラス瓶でリサイクル可能な点も◎</p>
-      <p class="rv__by">Kさん（40代・混合肌）— 認証済み購入</p>
+      <h4 class="rv__title" data-jp="パッケージが好き" data-en="Love the packaging">パッケージが好き</h4>
+      <p class="rv__txt"
+        data-jp="中身も良いですが、まずパッケージのミニマルさに惹かれました。洗面台に置いたときの佇まいが整います。ガラス瓶でリサイクル可能な点も◎"
+        data-en="The product itself is great, but I was first drawn in by the minimal packaging. It elevates the look of my bathroom shelf. Recyclable glass is a plus."
+      >中身も良いですが、まずパッケージのミニマルさに惹かれました。洗面台に置いたときの佇まいが整います。ガラス瓶でリサイクル可能な点も◎</p>
+      <p class="rv__by"
+        data-jp="Kさん（40代・混合肌）— 認証済み購入"
+        data-en="K (40s · Combination skin) — Verified purchase"
+      >Kさん（40代・混合肌）— 認証済み購入</p>
     </article>
     <article class="rv">
       <div class="rv__head">
         <span class="stars">★ ★ ★ ★ ★</span>
         <span class="rv__date">2026.04.10</span>
       </div>
-      <h4 class="rv__title">男性でも使いやすい</h4>
-      <p class="rv__txt">ジェンダーレスを謳っているだけあって、男性が洗面台に置いても違和感のないデザイン。テクスチャーも軽くて朝の髭剃り後にちょうど良いです。</p>
-      <p class="rv__by">Tさん（30代・脂性肌）— 認証済み購入</p>
+      <h4 class="rv__title" data-jp="男性でも使いやすい" data-en="Easy to use as a man">男性でも使いやすい</h4>
+      <p class="rv__txt"
+        data-jp="ジェンダーレスを謳っているだけあって、男性が洗面台に置いても違和感のないデザイン。テクスチャーも軽くて朝の髭剃り後にちょうど良いです。"
+        data-en="True to its genderless positioning, the design fits a man's bathroom perfectly. The light texture is just right after shaving in the morning."
+      >ジェンダーレスを謳っているだけあって、男性が洗面台に置いても違和感のないデザイン。テクスチャーも軽くて朝の髭剃り後にちょうど良いです。</p>
+      <p class="rv__by"
+        data-jp="Tさん（30代・脂性肌）— 認証済み購入"
+        data-en="T (30s · Oily skin) — Verified purchase"
+      >Tさん（30代・脂性肌）— 認証済み購入</p>
     </article>
   </div>
   <div style="text-align:center;margin-top:48px">
-    <a href="#" class="btn btn--outline">すべてのレビューを見る</a>
+    <a href="#" class="btn btn--outline" data-jp="すべてのレビューを見る" data-en="View all reviews">すべてのレビューを見る</a>
   </div>
 </section>
 
@@ -247,7 +328,10 @@
     <div class="ft__top">
       <div class="ft__brand">
         <span class="logo">AURA</span>
-        <p>国産自然由来原料 × 透明な処方。<br>"光は、肌から。" を合言葉に、必要なものだけを残すスキンケアを作っています。</p>
+        <p
+          data-jp-html="国産自然由来原料 × 透明な処方。<br>&quot;光は、肌から。&quot; を合言葉に、必要なものだけを残すスキンケアを作っています。"
+          data-en-html="Natural Japanese ingredients × transparent formulation.<br>“Light comes from within.” — skincare distilled to only what your skin needs."
+        >国産自然由来原料 × 透明な処方。<br>"光は、肌から。" を合言葉に、必要なものだけを残すスキンケアを作っています。</p>
       </div>
       <div class="ft__col">
         <h4>Shop</h4>
@@ -279,7 +363,7 @@
     <div class="ft__bottom">
       <span>© 2026 AURA. All rights reserved.</span>
       <div class="legal">
-        <a href="#">Terms</a><a href="#">Privacy</a><a href="#">特定商取引法</a>
+        <a href="#">Terms</a><a href="#">Privacy</a><a href="#" data-jp="特定商取引法" data-en="Commercial Transactions">特定商取引法</a>
       </div>
     </div>
   </div>
@@ -304,22 +388,135 @@ document.querySelectorAll('.thumb').forEach(t => {
     document.getElementById('gMain').src = t.dataset.img;
   });
 });
-// Quantity
-document.querySelectorAll('.qty button').forEach((b, i) => {
-  b.addEventListener('click', () => {
-    const span = b.parentElement.querySelector('span');
-    let n = parseInt(span.textContent);
-    n = i === 0 ? Math.max(1, n - 1) : n + 1;
-    span.textContent = n;
-  });
+
+// === State (qty + selected size) ===
+const state = { qty: 1, price: 6800, size: '30ml' };
+const buyLabel = document.getElementById('buy-label');
+const qtyDisplay = document.getElementById('qty-display');
+
+function buyText(total) {
+  return (window.AURA_I18N && AURA_I18N.current === 'en')
+    ? `Buy Now — ¥${total.toLocaleString()}`
+    : `購入する — ¥${total.toLocaleString()}`;
+}
+function updateBuyLabel() {
+  buyLabel.textContent = buyText(state.qty * state.price);
+  qtyDisplay.textContent = state.qty;
+}
+window.addEventListener('langchange', updateBuyLabel);
+
+document.getElementById('qty-minus').addEventListener('click', () => {
+  state.qty = Math.max(1, state.qty - 1); updateBuyLabel();
 });
-// Option selection
+document.getElementById('qty-plus').addEventListener('click', () => {
+  state.qty++; updateBuyLabel();
+});
+
 document.querySelectorAll('.opt').forEach(o => {
   o.addEventListener('click', () => {
     o.parentElement.querySelectorAll('.opt').forEach(x => x.classList.remove('is-active'));
     o.classList.add('is-active');
+    state.price = parseInt(o.dataset.price);
+    state.size = o.dataset.size;
+    updateBuyLabel();
   });
 });
+
+// === Stripe Demo Checkout ===
+const STRIPE_PUBLISHABLE_KEY = 'pk_test_DEMO_KEY_REPLACE_ME';
+
+document.getElementById('buy-btn').addEventListener('click', () => {
+  const btn = document.getElementById('buy-btn');
+  btn.disabled = true;
+  buyLabel.textContent = (AURA_I18N.current === 'en') ? 'Preparing checkout...' : '決済画面を準備中...';
+  setTimeout(() => showDemoCheckout(), 500);
+});
+
+function showDemoCheckout() {
+  const total = (state.qty * state.price).toLocaleString();
+  const isEn = window.AURA_I18N && AURA_I18N.current === 'en';
+  const labels = isEn ? {
+    ribbon: 'PORTFOLIO DEMO — No real payment is processed',
+    total: 'Total',
+    email: 'Email',
+    card: 'Card information',
+    name: 'Name on card',
+    pay: `Pay ¥${total}`,
+    note: 'This is a demo. No actual charge is made.',
+  } : {
+    ribbon: 'PORTFOLIO DEMO — 実際の決済は発生しません',
+    total: '合計',
+    email: 'メールアドレス',
+    card: 'カード情報',
+    name: 'カード名義',
+    pay: `¥${total} を支払う`,
+    note: 'これはデモです。実際の課金は発生しません。',
+  };
+
+  const overlay = document.createElement('div');
+  overlay.className = 'stripe-demo-overlay';
+  overlay.innerHTML = `
+    <div class="stripe-demo">
+      <button class="stripe-demo__close" aria-label="close">×</button>
+      <div class="stripe-demo__demo-ribbon">${labels.ribbon}</div>
+      <div class="stripe-demo__header">
+        <span class="stripe-demo__brand">stripe</span>
+        <span class="stripe-demo__test">DEMO</span>
+      </div>
+      <div class="stripe-demo__body">
+        <div class="stripe-demo__merchant">
+          <strong>AURA <small style="font-weight:400;color:#697386;font-size:0.7rem;letter-spacing:0.1em;margin-left:6px">— FICTIONAL BRAND</small></strong>
+          <span>Light Serum 04 (${state.size}) × ${state.qty}</span>
+        </div>
+        <div class="stripe-demo__total">
+          <span>${labels.total}</span>
+          <b>¥${total}</b>
+        </div>
+        <div class="stripe-demo__field">
+          <label>${labels.email}</label>
+          <input type="email" value="customer@example.com">
+        </div>
+        <div class="stripe-demo__field">
+          <label>${labels.card}</label>
+          <input type="text" value="4242 4242 4242 4242" maxlength="19">
+          <div class="stripe-demo__row">
+            <input type="text" value="12 / 30" maxlength="7">
+            <input type="text" value="123" maxlength="3">
+          </div>
+        </div>
+        <div class="stripe-demo__field">
+          <label>${labels.name}</label>
+          <input type="text" value="TARO YAMADA">
+        </div>
+        <button class="stripe-demo__pay">${labels.pay}</button>
+        <p class="stripe-demo__note">${labels.note}</p>
+      </div>
+    </div>
+  `;
+  document.body.appendChild(overlay);
+  requestAnimationFrame(() => overlay.classList.add('is-shown'));
+
+  const close = () => {
+    overlay.classList.remove('is-shown');
+    setTimeout(() => overlay.remove(), 300);
+    document.getElementById('buy-btn').disabled = false;
+    updateBuyLabel();
+  };
+  overlay.querySelector('.stripe-demo__close').addEventListener('click', close);
+  overlay.addEventListener('click', e => { if (e.target === overlay) close(); });
+
+  overlay.querySelector('.stripe-demo__pay').addEventListener('click', () => {
+    overlay.querySelector('.stripe-demo__pay').textContent = isEn ? 'Processing...' : '処理中...';
+    overlay.querySelector('.stripe-demo__pay').disabled = true;
+    setTimeout(() => {
+      overlay.classList.remove('is-shown');
+      setTimeout(() => {
+        overlay.remove();
+        window.location.href = `success.html?size=${state.size}&qty=${state.qty}&total=${state.qty * state.price}`;
+      }, 300);
+    }, 1500);
+  });
+}
 </script>
 
 </body>
